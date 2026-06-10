@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="beIN_Sports_1_FHD" tvg-name="beIN SPORTS 1 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 1 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/1.ts
+#EXTINF:-1 tvg-id="beIN_Sports_2_FHD" tvg-name="beIN SPORTS 2 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 2 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/2.ts
+#EXTINF:-1 tvg-id="beIN_Sports_3_FHD" tvg-name="beIN SPORTS 3 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 3 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/3.ts
+#EXTINF:-1 tvg-id="beIN_Sports_4_FHD" tvg-name="beIN SPORTS 4 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 4 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/4.ts
+#EXTINF:-1 tvg-id="beIN_Sports_5_FHD" tvg-name="beIN SPORTS 5 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 5 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/5.ts
+#EXTINF:-1 tvg-id="beIN_Sports_6_FHD" tvg-name="beIN SPORTS 6 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 6 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/6.ts
+#EXTINF:-1 tvg-id="beIN_Sports_7_FHD" tvg-name="beIN SPORTS 7 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 7 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/7.ts
+#EXTINF:-1 tvg-id="beIN_Sports_8_FHD" tvg-name="beIN SPORTS 8 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 8 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/8.ts
+#EXTINF:-1 tvg-id="beIN_Sports_9_FHD" tvg-name="beIN SPORTS 9 FHD" group-title="SPOR: beIN SPORTS",beIN SPORTS 9 FHD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/9.ts
+#EXTINF:-1 tvg-id="SSC_Sport_1_HD" tvg-name="SSC SPORT 1 HD" group-title="SPOR: SSC SPORTS",SSC SPORT 1 HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/10.ts
+#EXTINF:-1 tvg-id="SSC_Sport_2_HD" tvg-name="SSC SPORT 2 HD" group-title="SPOR: SSC SPORTS",SSC SPORT 2 HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/11.ts
+#EXTINF:-1 tvg-id="SSC_Sport_3_HD" tvg-name="SSC SPORT 3 HD" group-title="SPOR: SSC SPORTS",SSC SPORT 3 HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/12.ts
+#EXTINF:-1 tvg-id="Al_Iraqi_Sport" tvg-name="Al Iraqi Sport HD" group-title="IRAQ",العراقية الرياضية HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/13.ts
+#EXTINF:-1 tvg-id="Al_Sharqiya" tvg-name="Al Sharqiya HD" group-title="IRAQ",الشرقية HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/14.ts
+#EXTINF:-1 tvg-id="Al_Sumaria" tvg-name="Al Sumaria HD" group-title="IRAQ",السومرية HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/15.ts
+#EXTINF:-1 tvg-id="Al_Rasheed" tvg-name="Al Rasheed HD" group-title="IRAQ",قناة الرشيد HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/16.ts
+#EXTINF:-1 tvg-id="Dijlah" tvg-name="Dijlah HD" group-title="IRAQ",دجلة الفضائية HD
+http://spidertv.info:80/live/3txo2FJgYc/jZ3XYjeumH/17.ts
